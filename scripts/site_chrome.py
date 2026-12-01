@@ -199,8 +199,8 @@ def wants_nocos_cta(art: dict) -> bool:
 def nocos_article_block(slug: str) -> str:
     return f"""<aside class="module-nocos" aria-labelledby="nocos-{slug}">
   <h2 id="nocos-{slug}" class="module-title">Need help setting this up for your business?</h2>
-  <p>Why Do We Need AI is from Nocos Consulting, a New Jersey tech consultancy for small and family-owned businesses. Nocos sets up AI, automation, websites and apps, and starts with a free conversation about what you need.</p>
-  <a class="button button--secondary" href="{NOCOS_CONTACT_URL}">Talk to Nocos Consulting</a>
+  <p>I&#x27;m Ross, and this site is from Nocos Consulting, my New Jersey tech consultancy for small and family-owned businesses. We set up AI, automation, websites and apps, starting with a free conversation about what you need.</p>
+  <a class="button button--secondary" href="{NOCOS_CONTACT_URL}">Talk to Ross at Nocos</a>
 </aside>"""
 
 

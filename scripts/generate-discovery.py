@@ -21,8 +21,9 @@ IDENTITY = {
          'sameAs': ['https://x.com/whydoweneedai'],
          'parentOrganization': {'@type': 'Organization', 'name': 'Nocos Consulting',
                                 'url': 'https://nocosconsulting.com/'}},
-        {'@type': 'Person', '@id': PERSON, 'name': 'Ross C', 'url': PERSON,
+        {'@type': 'Person', '@id': PERSON, 'name': 'Ross at Nocos', 'url': PERSON,
          'jobTitle': 'Editor', 'worksFor': {'@id': ORG},
+         'affiliation': {'@type': 'Organization', 'name': 'Nocos Consulting', 'url': 'https://nocosconsulting.com/'},
          'description': 'Editor of Why Do We Need AI, a plain-English publication about what AI is actually good for at work and at home.'}
     ]}
 
@@ -39,7 +40,7 @@ def normalize(value):
         return value
     if value.get('@type') == 'Organization':
         return {'@id': ORG}
-    if value.get('@type') == 'Person' and value.get('name') == 'Ross C':
+    if value.get('@type') == 'Person' and value.get('name') == 'Ross at Nocos':
         return {'@id': PERSON}
     return {k: normalize(v) for k, v in value.items()}
 

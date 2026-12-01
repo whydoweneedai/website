@@ -117,7 +117,7 @@ def refresh_article_meta(header: str, art: dict) -> str:
     meta = (
         f'<div class="article-meta"><time datetime="{pub_iso}">{pub}</time>'
         f"{updated}<span>•</span><span>{read}-minute read</span>"
-        f'<span>•</span><span>By <a href="/about/">Ross C</a>, editor</span></div>'
+        f'<span>•</span><span>By <a href="/about/">Ross at Nocos</a>, editor</span></div>'
     )
     if re.search(r'<div class="article-meta">', header):
         return re.sub(r'<div class="article-meta">.*?</div>', meta, header, count=1, flags=re.DOTALL)

@@ -43,7 +43,7 @@ for url in urls:
  orgs=[n for n in nodes if n.get('@type')=='Organization'];people=[n for n in nodes if n.get('@type')=='Person']
  assert len(orgs)==1 and orgs[0]['@id']==ORG and orgs[0]['name']=='Why Do We Need AI',rel
  assert orgs[0]['sameAs']==['https://x.com/whydoweneedai']
- assert len(people)==1 and people[0]['@id']==PERSON and people[0]['name']=='Ross C',rel
+ assert len(people)==1 and people[0]['@id']==PERSON and people[0]['name']=='Ross at Nocos',rel
  assert 'sameAs' not in people[0],rel
  assert len([1 for t,a in page.tags if t=='meta' and a.get('property')=='og:image'])==1,rel
  assert len([1 for t,a in page.tags if t=='link' and a.get('type')=='application/rss+xml'])==1,rel
