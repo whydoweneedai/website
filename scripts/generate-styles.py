@@ -592,6 +592,14 @@ h3 { font-size: var(--text-h3); margin: 0 0 var(--space-2); }
 .module-readyscore--compact { padding: var(--space-5); }
 .module-readyscore p { margin: 0 0 var(--space-4); color: var(--color-ink-muted); }
 .module-readyscore-copy { flex: 1 1 14rem; }
+.module-nocos {
+  margin: var(--space-7) 0 var(--space-6);
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  background: linear-gradient(135deg, var(--color-accent-soft) 0%, var(--color-paper) 55%);
+}
+.module-nocos p { margin: 0 0 var(--space-4); color: var(--color-ink-muted); }
 .module-title { font-family: var(--font-display); font-size: 1.125rem; font-weight: 800; margin: 0 0 var(--space-2); }
 
 /* —— Newsletter —— */

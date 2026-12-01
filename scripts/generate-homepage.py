@@ -126,7 +126,12 @@ def main():
       "@type": "Organization",
       "name": "Why Do We Need AI",
       "url": "https://whydoweneedai.com/",
-      "logo": {{ "@type": "ImageObject", "url": "{LOGO_OG}" }}
+      "logo": {{ "@type": "ImageObject", "url": "{LOGO_OG}" }},
+      "parentOrganization": {{
+        "@type": "Organization",
+        "name": "Nocos Consulting",
+        "url": "https://nocosconsulting.com/"
+      }}
     }}
   }}
   </script>

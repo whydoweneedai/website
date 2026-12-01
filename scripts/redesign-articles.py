@@ -19,6 +19,8 @@ from site_chrome import (
     header_nav,
     html_newsletter_attr,
     newsletter_article_block,
+    nocos_article_block,
+    wants_nocos_cta,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,8 +56,9 @@ def article_extras(slug: str, site):
     more_topic = ""
     if topic in site["topic_pages"]:
         more_topic = f'  <p class="topic-more"><a href="/topics/{topic}/">More in {topic_label} →</a></p>\n'
+    nocos = nocos_article_block(slug) + "\n" if wants_nocos_cta(art) else ""
     return f"""
-<aside class="article-share" aria-label="Share this article">
+{nocos}<aside class="article-share" aria-label="Share this article">
   <p class="article-share-label">Share</p>
   <div class="share-actions">
     <button type="button" class="share-btn" data-share-copy data-share-url="{url}">Copy link</button>

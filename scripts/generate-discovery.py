@@ -18,7 +18,9 @@ IDENTITY = {
     '@context': 'https://schema.org', '@graph': [
         {'@type': 'Organization', '@id': ORG, 'name': 'Why Do We Need AI',
          'url': ORIGIN + '/', 'logo': ORIGIN + '/website_logo.png',
-         'sameAs': ['https://x.com/whydoweneedai']},
+         'sameAs': ['https://x.com/whydoweneedai'],
+         'parentOrganization': {'@type': 'Organization', 'name': 'Nocos Consulting',
+                                'url': 'https://nocosconsulting.com/'}},
         {'@type': 'Person', '@id': PERSON, 'name': 'Ross C', 'url': PERSON,
          'jobTitle': 'Editor', 'worksFor': {'@id': ORG},
          'description': 'Editor of Why Do We Need AI, a plain-English publication about what AI is actually good for at work and at home.'}
