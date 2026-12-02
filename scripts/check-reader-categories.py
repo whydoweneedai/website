@@ -6,8 +6,8 @@ from site_data import load_site
 from html.parser import HTMLParser
 ROOT=Path(__file__).resolve().parents[1]
 site=load_site(); categories=site['topic_pages']; assert len(categories)==3
-assert len(site['articles'])==9
-assert {c:sum(a['topic']==c for a in site['articles']) for c in categories}=={'getting-started':2,'using-ai-at-work':3,'tools-comparisons':2}
+assert len(site['articles'])==12
+assert {c:sum(a['topic']==c for a in site['articles']) for c in categories}=={'getting-started':3,'using-ai-at-work':5,'tools-comparisons':2}
 class Links(HTMLParser):
  def __init__(self,s):super().__init__();self.hrefs=[];self.feed(s)
  def handle_starttag(self,t,a):
@@ -43,7 +43,7 @@ for old,dest in site['raw']['legacyTopicRedirects'].items():
  for suffix in ['', '/', '/index.html']:
   assert any(x['from']==f'/topics/{old}{suffix}' and x['to']==dest and x['status']==301 for x in routes)
  assert dest in (ROOT/'topics'/old/'index.html').read_text()
-index=json.loads((ROOT/'search/search-index.json').read_text());assert len(index)==9
+index=json.loads((ROOT/'search/search-index.json').read_text());assert len(index)==12
 assert sum(not x['topic'] for x in index)==2
 assert {x['format'] for x in index}=={'Guide','Comparison'}
-print('PASS: three category hubs (2/3/2), all 9 articles (use --check-prose for baseline equality), uncategorized personal guides, navigation, search and 18 legacy redirects')
+print('PASS: three category hubs (3/5/2), all 12 articles (use --check-prose for baseline equality), uncategorized personal guides, navigation, search and 18 legacy redirects')
