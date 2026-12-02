@@ -19,6 +19,8 @@ from site_chrome import (
     header_nav,
     html_newsletter_attr,
     newsletter_article_block,
+    nocos_article_block,
+    wants_nocos_cta,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,8 +56,9 @@ def article_extras(slug: str, site):
     more_topic = ""
     if topic in site["topic_pages"]:
         more_topic = f'  <p class="topic-more"><a href="/topics/{topic}/">More in {topic_label} →</a></p>\n'
+    nocos = nocos_article_block(slug) + "\n" if wants_nocos_cta(art) else ""
     return f"""
-<aside class="article-share" aria-label="Share this article">
+{nocos}<aside class="article-share" aria-label="Share this article">
   <p class="article-share-label">Share</p>
   <div class="share-actions">
     <button type="button" class="share-btn" data-share-copy data-share-url="{url}">Copy link</button>
@@ -114,7 +117,7 @@ def refresh_article_meta(header: str, art: dict) -> str:
     meta = (
         f'<div class="article-meta"><time datetime="{pub_iso}">{pub}</time>'
         f"{updated}<span>•</span><span>{read}-minute read</span>"
-        f'<span>•</span><span>By <a href="/about/">Ross C</a>, editor</span></div>'
+        f'<span>•</span><span>By <a href="/about/">Ross at Nocos</a>, editor</span></div>'
     )
     if re.search(r'<div class="article-meta">', header):
         return re.sub(r'<div class="article-meta">.*?</div>', meta, header, count=1, flags=re.DOTALL)
@@ -187,7 +190,8 @@ def _dedupe_head_tags(head: str) -> str:
 def clean_article_head(head: str) -> str:
     """Strip chrome duplicates; keep page metadata and schema."""
     head = _dedupe_head_tags(head)
-    head = head.strip()
+    # Drop blank lines so a rebuild leaves an unchanged page unchanged.
+    head = re.sub(r"\n\s*\n", "\n", head.strip())
     return f"{head}\n{FONT.strip()}"
 
 

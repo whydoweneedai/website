@@ -98,6 +98,8 @@ def mascot_img(size: str = "md", decorative: bool = True) -> str:
 
 
 X_URL = "https://x.com/whydoweneedai"
+NOCOS_URL = "https://nocosconsulting.com/"
+NOCOS_CONTACT_URL = "https://nocosconsulting.com/#contact"
 XSVG = '<svg class="xicon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg>'
 
 
@@ -124,7 +126,7 @@ def header_nav(current_path: str = "") -> str:
 def footer_html() -> str:
     return f"""<footer class="site-footer">
   <div class="publication-footer">
-    <p>© WhyDoWeNeedAI · Practical AI for small business</p>
+    <p>© WhyDoWeNeedAI · Practical AI for small business · From <a href="{NOCOS_URL}">Nocos Consulting</a></p>
     <nav aria-label="Footer">
       <a href="/blog/">Blog</a>
       <a href="/ai-readyscore/">ReadyScore</a>
@@ -181,6 +183,25 @@ def newsletter_article_block(slug: str) -> str:
       </div>
     </form>
   </aside>"""
+
+
+def wants_nocos_cta(art: dict) -> bool:
+    """Business articles end with a short note on getting help from Nocos.
+
+    On by default for articles with a business topic; set "nocosCta": true/false
+    on an article in data/site.json to override.
+    """
+    if "nocosCta" in art:
+        return bool(art["nocosCta"])
+    return bool(art.get("topic"))
+
+
+def nocos_article_block(slug: str) -> str:
+    return f"""<aside class="module-nocos" aria-labelledby="nocos-{slug}">
+  <h2 id="nocos-{slug}" class="module-title">Need help setting this up for your business?</h2>
+  <p>I&#x27;m Ross, and this site is from Nocos Consulting, my New Jersey tech consultancy for small and family-owned businesses. We set up AI, automation, websites and apps, starting with a free conversation about what you need.</p>
+  <a class="button button--secondary" href="{NOCOS_CONTACT_URL}">Talk to Ross at Nocos</a>
+</aside>"""
 
 
 def readyscore_module(title_id: str = "readyscore-title", compact: bool = False) -> str:

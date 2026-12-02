@@ -6,20 +6,20 @@
     "active": false
   },
   "homepage": {
-    "leadSlug": "chatgpt-budget-from-bank-statement",
+    "leadSlug": "why-do-we-need-ai",
     "featuredSlugs": [
-      "thanksgiving-plan-chatgpt-menu-timeline-grocery-list",
-      "avoid-ai-workslop",
-      "chatgpt-vs-claude-vs-gemini-vs-copilot",
-      "ai-vs-automation"
+      "how-small-businesses-use-ai",
+      "will-ai-take-my-job",
+      "chatgpt-budget-from-bank-statement",
+      "avoid-ai-workslop"
     ],
     "latestSlugs": [
+      "how-small-businesses-use-ai",
+      "will-ai-take-my-job",
       "avoid-ai-workslop",
       "how-customers-find-small-business-chatgpt",
       "thanksgiving-plan-chatgpt-menu-timeline-grocery-list",
       "data-ai-tools",
-      "ai-vs-automation",
-      "choose-first-ai-tool",
       "what-to-automate-first"
     ],
     "editorsPickSlugs": [
@@ -45,6 +45,51 @@
   ],
   "articles": [
     {
+      "slug": "why-do-we-need-ai",
+      "topic": "getting-started",
+      "date": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "readMin": 11,
+      "hero": "typographic",
+      "imageAlt": "Illustration: the headline Why do we need AI beside the robot-head mark.",
+      "searchTitle": "Why do we need AI? 7 problems it's already solving",
+      "searchDek": "Not because it's clever, but because some problems have outgrown the number of people available to solve them. Seven real examples, with the numbers, and an honest list of what AI can't fix.",
+      "format": "Guide",
+      "metaTitle": "Why Do We Need AI? 7 Problems It's Already Solving",
+      "metaDescription": "Why do we need AI? 7 real problems it already helps with, from missed cancers to fraud and floods, with the numbers and an honest look at its limits.",
+      "takeaway": "In a Swedish trial of 106,000 women, AI-supported screening found 29% more cancers with no rise in false alarms."
+    },
+    {
+      "slug": "will-ai-take-my-job",
+      "topic": "using-ai-at-work",
+      "date": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "readMin": 9,
+      "hero": "typographic",
+      "imageAlt": "Illustration: the headline Will AI take my job beside the robot-head mark.",
+      "searchTitle": "Will AI take my job? A calm way to check your own risk",
+      "searchDek": "Job titles don't tell you much. Here is what the 2026 research actually shows, a 15-minute self-check built on your own tasks, and three things to do this month.",
+      "format": "Guide",
+      "metaTitle": "Will AI Take My Job? A Calm Way to Check Your Risk",
+      "metaDescription": "Will AI take your job? A 15-minute self-check based on your daily tasks, not your job title, with what 2026 research shows and 3 steps for this month.",
+      "takeaway": "Your risk depends less on your job title than on what your days are made of."
+    },
+    {
+      "slug": "how-small-businesses-use-ai",
+      "topic": "using-ai-at-work",
+      "date": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "readMin": 8,
+      "hero": "typographic",
+      "imageAlt": "Illustration: the headline How small businesses are using AI beside the robot-head mark.",
+      "searchTitle": "How small businesses are using AI: real examples",
+      "searchDek": "Seven tasks small businesses actually hand to AI, from customer replies to bookkeeping, with what the numbers say and the catch for each.",
+      "format": "Guide",
+      "metaTitle": "How Small Businesses Use AI: Real Examples (2026)",
+      "metaDescription": "How small businesses really use AI in 2026: real examples from marketing to bookkeeping, what each saves, what can go wrong, and where to start.",
+      "takeaway": "Most small businesses use AI to help staff, not replace them: in Census research just 2% reported cutting jobs because of it."
+    },
+    {
       "slug": "chatgpt-budget-from-bank-statement",
       "topic": null,
       "date": "2026-10-28",
@@ -64,7 +109,7 @@
       "slug": "thanksgiving-plan-chatgpt-menu-timeline-grocery-list",
       "topic": null,
       "date": "2026-10-28",
-      "dateModified": "2026-11-08",
+      "dateModified": "2026-11-27",
       "readMin": 6,
       "hero": "typographic",
       "imageAlt": "Illustration: Thanksgiving menu, timeline, and grocery list beside a chat prompt.",

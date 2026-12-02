@@ -1,5 +1,35 @@
 [
   {
+    "title": "How small businesses are using AI: real examples",
+    "dek": "Seven tasks small businesses actually hand to AI, from customer replies to bookkeeping, with what the numbers say and the catch for each.",
+    "topic": "Using AI at Work",
+    "format": "Guide",
+    "topicSlug": "using-ai-at-work",
+    "url": "/blog/how-small-businesses-use-ai/",
+    "date": "Dec 2, 2026",
+    "dateIso": "2026-12-02"
+  },
+  {
+    "title": "Will AI take my job? A calm way to check your own risk",
+    "dek": "Job titles don't tell you much. Here is what the 2026 research actually shows, a 15-minute self-check built on your own tasks, and three things to do this month.",
+    "topic": "Using AI at Work",
+    "format": "Guide",
+    "topicSlug": "using-ai-at-work",
+    "url": "/blog/will-ai-take-my-job/",
+    "date": "Dec 2, 2026",
+    "dateIso": "2026-12-02"
+  },
+  {
+    "title": "Why do we need AI? 7 problems it's already solving",
+    "dek": "Not because it's clever, but because some problems have outgrown the number of people available to solve them. Seven real examples, with the numbers, and an honest list of what AI can't fix.",
+    "topic": "Getting Started",
+    "format": "Guide",
+    "topicSlug": "getting-started",
+    "url": "/blog/why-do-we-need-ai/",
+    "date": "Dec 2, 2026",
+    "dateIso": "2026-12-02"
+  },
+  {
     "title": "How to avoid AI workslop that wastes your reader’s time",
     "dek": "AI can make unfinished thinking look finished. Before sending a draft, check whether your reader has the facts, decisions and next steps they need.",
     "topic": "Using AI at Work",
